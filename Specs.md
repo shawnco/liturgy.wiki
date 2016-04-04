@@ -6,31 +6,31 @@ Each office is made of pieces that I call elements for the sake of this project.
 
 * Advent 
 * Christmas 
-* epiphany
-* lent
+* Epiphany
+* Lent
 * Easter 
 * Pentecost 
-* ordinary time 
+* Ordinary time 
 
 In general, the following elements depends on season, week, and day: antiphon, psalmody, hymn, reading, responsory, prayer, and Lord's prayer. 
 
 There are six offices each with a specific order of elements:
 * Matins
-* * Versicles
-* * Venite
-* * Psalmody antiphon 
-* * Two(note1) psalms
-* * Gloria Patri
-* * Hymn 
-* * Reading 
-* * Responsory
-* * Lesson 
-* * Canticle antiphon
-* * Canticle (Benedictus or Te Deum) 
-* * Salutation 
-* * Weekly prayer
-* * Devotional prayer 
-* * Morning prayer
-* * Kyrie
-* * Lord's prayer
-* * Benediction 
+  * Versicles
+  * Venite
+  * Psalmody antiphon 
+  * Two(note1) psalms
+  * Gloria Patri
+  * Hymn 
+  * Reading 
+  * Responsory
+  * Lesson 
+  * Canticle antiphon
+  * Canticle (Benedictus or Te Deum) 
+  * Salutation 
+  * Weekly prayer
+  * Devotional prayer 
+  * Morning prayer
+  * Kyrie
+  * Lord's prayer
+  * Benediction 
