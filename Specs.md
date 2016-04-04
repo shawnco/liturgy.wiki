@@ -16,16 +16,21 @@ In general, the following elements depends on season, week, and day: antiphon, p
 
 There are six offices each with a specific order of elements:
 * Matins
-** Versicles
-** Canticle antiphon 
-** Canticle (either Benedictus or Te Deum) 
-** Psalmody antiphon 
-** Two(*) psalms
-** Gloria Patri
-** Hymn 
-** Reading 
-** Responsory
-** Lesson 
-** Weekly prayer 
-** Morning prayer 
-** Benediction 
+* * Versicles
+* * Venite
+* * Psalmody antiphon 
+* * Two(note1) psalms
+* * Gloria Patri
+* * Hymn 
+* * Reading 
+* * Responsory
+* * Lesson 
+* * Canticle antiphon
+* * Canticle (Benedictus or Te Deum) 
+* * Salutation 
+* * Weekly prayer
+* * Devotional prayer 
+* * Morning prayer
+* * Kyrie
+* * Lord's prayer
+* * Benediction 
